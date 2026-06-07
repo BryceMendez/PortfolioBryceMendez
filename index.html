@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bryce Mendez — IT Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ═══ CURSOR ═══ -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ═══ NAV ═══ -->
+  <nav class="nav" id="nav">
+    <a href="#home" class="nav-logo">BM<span class="accent">.</span></a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#ai-section">AI</a></li>
+      <li><a href="#tools-section">Tools</a></li>
+      <li><a href="#services">Skills</a></li>
+      <li><a href="#portfolio">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="home">
+    <canvas class="hero-canvas" id="heroCanvas"></canvas>
+    <div class="hero-grid-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-tag">Available for Opportunities</div>
+      <h1 class="hero-name">
+        <span class="hero-hi">Hello <span class="wave">👋</span></span>
+        <span class="hero-im">I'm</span>
+        <span class="hero-big">Bryce<br><span class="outline-text">Mendez</span></span>
+      </h1>
+      <div class="hero-role">
+        <span class="role-prefix">—</span>
+        <span class="role-text" id="roleText"></span>
+        <span class="role-cursor">|</span>
+      </div>
+      <p class="hero-desc">3rd-year BSIT student at University of Cebu · Spice Factory Scholar · Builder of things that matter.</p>
+      <div class="hero-cta">
+        <a href="https://brycemendez.github.io/Portfolio/images/BryceMendez_CV.pdf" class="btn btn-primary" download>Download CV</a>
+        <a href="#portfolio" class="btn btn-ghost">View Projects →</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://www.facebook.com/bryce.mendez.513333" target="_blank" class="social-link" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/yce_mndz/" target="_blank" class="social-link" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/mendezbryce" target="_blank" class="social-link" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="mailto:brycemendez570@gmail.com" class="social-link" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <div class="hero-image-ring ring1"></div>
+      <div class="hero-image-ring ring2"></div>
+      <div class="hero-image-ring ring3"></div>
+      <img src="https://brycemendez.github.io/Portfolio/images/home.png" alt="Bryce Mendez" class="hero-image" />
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══ ABOUT ═══ -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-label">01 / About</div>
+      <div class="about-grid">
+        <div class="about-image-col">
+          <div class="about-img-frame">
+            <img src="https://brycemendez.github.io/Portfolio/images/about.png" alt="About Bryce" class="about-img" />
+            <div class="about-img-accent"></div>
+          </div>
+          <div class="about-stat-cards">
+            <div class="stat-card">
+              <span class="stat-num">3+</span>
+              <span class="stat-lbl">Years<br>Learning</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">6+</span>
+              <span class="stat-lbl">Projects<br>Completed</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">UC</span>
+              <span class="stat-lbl">Cebu<br>Banilad</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-content-col">
+          <h2 class="section-title">About <span class="accent">Me</span></h2>
+          <p class="about-lead">I'm a third-year Bachelor of Science in Information Technology student at the University of Cebu, actively building my skills across development, design, and emerging technologies.</p>
+          <p class="about-body">A proud Spice Factory Scholar, I'm deeply committed to growing both academically and as a contributor to my community — through student organizations, volunteering events, and continuous self-driven learning.</p>
+
+          <div class="about-tabs">
+            <button class="tab-btn active" data-tab="education">Education</button>
+            <button class="tab-btn" data-tab="affiliations">Affiliations</button>
+            <button class="tab-btn" data-tab="workshops">Workshops</button>
+          </div>
+
+          <div class="tab-content active" id="education">
+            <div class="timeline">
+              <div class="tl-item"><span class="tl-year">2023–2027</span><div class="tl-info"><strong>University of Cebu Banilad</strong><span>BSIT — Bachelor of Science in Information Technology</span></div></div>
+              <div class="tl-item"><span class="tl-year">2021–2023</span><div class="tl-info"><strong>Ganaan Christian Academy</strong><span>Senior High — Science, Technology, Engineering & Mathematics</span></div></div>
+              <div class="tl-item"><span class="tl-year">2017–2021</span><div class="tl-info"><strong>Marigondon National High School</strong><span>Junior High School</span></div></div>
+              <div class="tl-item"><span class="tl-year">2011–2017</span><div class="tl-info"><strong>Basak Elementary School</strong><span>Elementary Education</span></div></div>
+            </div>
+          </div>
+
+          <div class="tab-content" id="affiliations">
+            <div class="timeline">
+              <div class="tl-item"><span class="tl-year">2025</span><div class="tl-info"><strong>Bon Odori Working Volunteers</strong><span>Community Volunteer</span></div></div>
+              <div class="tl-item"><span class="tl-year">2024–2025</span><div class="tl-info"><strong>Philippine Society of Information Students</strong><span>Active Member</span></div></div>
+              <div class="tl-item"><span class="tl-year">2023–2027</span><div class="tl-info"><strong>Spice Factory Scholar</strong><span>Active Scholarship Recipient</span></div></div>
+            </div>
+          </div>
+
+          <div class="tab-content" id="workshops">
+            <div class="timeline">
+              <div class="tl-item"><span class="tl-year">2024</span><div class="tl-info"><strong>Google Developer Groups</strong><span>Build with AI — Workshop Participant</span></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ AI SECTION ═══ -->
+  <section class="ai-section" id="ai-section">
+    <div class="ai-bg-glow"></div>
+    <div class="container">
+      <div class="section-label">02 / Artificial Intelligence</div>
+      <h2 class="section-title">Working with <span class="accent">AI Agents</span></h2>
+      <p class="section-sub">I actively integrate cutting-edge AI tools into my development workflow — using them for code generation, ideation, debugging, and productivity. Here's a look at the agents I work with regularly.</p>
+
+      <div class="ai-float-arena" id="aiFloatArena">
+        <!-- AI Agent cards injected by JS -->
+      </div>
+
+      <div class="ai-explain-grid">
+        <div class="ai-explain-card">
+          <div class="ai-exp-icon">🤖</div>
+          <h4>What are AI Agents?</h4>
+          <p>AI agents are intelligent systems that can reason, plan, and execute multi-step tasks autonomously. They go beyond simple chatbots — they can use tools, browse the web, write and run code, and interact with external services to complete complex goals.</p>
+        </div>
+        <div class="ai-explain-card">
+          <div class="ai-exp-icon">⚡</div>
+          <h4>How I use them</h4>
+          <p>I leverage AI agents to accelerate development — from scaffolding full-stack apps in cursor to debugging logic errors with Claude, generating UI mockups, writing test cases, and even performing automated research. AI has fundamentally changed how I build.</p>
+        </div>
+        <div class="ai-explain-card">
+          <div class="ai-exp-icon">🎯</div>
+          <h4>Why it matters</h4>
+          <p>Proficiency with AI tools is rapidly becoming a core engineering skill. Understanding when and how to prompt, direct, and verify AI output gives me a significant productivity multiplier while maintaining code quality and ownership of the work.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TOOLS SECTION ═══ -->
+  <section class="tools-section" id="tools-section">
+    <div class="container">
+      <div class="section-label">03 / Development Environment</div>
+      <h2 class="section-title">Tools I <span class="accent">Work With</span></h2>
+      <p class="section-sub">My daily development stack — the platforms, IDEs, and services I rely on to design, build, test, and deploy software.</p>
+
+      <div class="tools-grid" id="toolsGrid">
+        <!-- Injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SERVICES / SKILLS ═══ -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-label">04 / Competencies</div>
+      <h2 class="section-title">What I <span class="accent">Do</span></h2>
+      <div class="services-grid">
+        <div class="service-card" data-delay="0">
+          <div class="service-num">01</div>
+          <div class="service-icon">🎨</div>
+          <h3>Graphic Design</h3>
+          <p>Creating clean, purposeful visuals — from UI assets and social media graphics to layouts that communicate clearly and look professionally polished.</p>
+          <div class="service-tags"><span>Figma</span><span>Canva</span><span>Adobe</span></div>
+        </div>
+        <div class="service-card" data-delay="100">
+          <div class="service-num">02</div>
+          <div class="service-icon">🌐</div>
+          <h3>Web Development</h3>
+          <p>Building functional and user-friendly web experiences — from responsive HTML/CSS layouts to dynamic JavaScript interfaces and backend integrations.</p>
+          <div class="service-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </div>
+        <div class="service-card" data-delay="200">
+          <div class="service-num">03</div>
+          <div class="service-icon">💻</div>
+          <h3>Programming</h3>
+          <p>Comfortable working across the full stack — designing front-end interfaces and handling server-side logic in Java, C#, JavaScript, and more.</p>
+          <div class="service-tags"><span>Java</span><span>C#</span><span>SQL</span></div>
+        </div>
+        <div class="service-card" data-delay="300">
+          <div class="service-num">04</div>
+          <div class="service-icon">📱</div>
+          <h3>Mobile Design</h3>
+          <p>Prototyping and designing mobile application interfaces using Figma, with focus on UX flows, user journeys, and intuitive interaction patterns.</p>
+          <div class="service-tags"><span>Figma</span><span>Android Studio</span><span>Firebase</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PROJECTS ═══ -->
+  <section class="portfolio-section" id="portfolio">
+    <div class="container">
+      <div class="section-label">05 / Projects</div>
+      <h2 class="section-title">Latest <span class="accent">Projects</span></h2>
+      <div class="projects-grid">
+
+        <div class="project-card featured">
+          <div class="project-img-wrap">
+            <img src="https://brycemendez.github.io/Portfolio/images/enrollmentsystem.png" alt="Enrollment System" />
+            <div class="project-overlay">
+              <a href="https://1drv.ms/f/c/828b5eac5eed3c44/Ek2F77W0w-NHq8g8OhNRgP8B6QBVss7vEMYeh5ZGYJdzGw?e=ZFSVUA" target="_blank" class="project-link-btn">View Project →</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span>C#</span><span>SQL</span><span>Desktop App</span></div>
+            <h3>Enrollment System</h3>
+            <p>Final project in Application Development — a full enrollment management system built with C# and SQL for database operations.</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="https://brycemendez.github.io/Portfolio/images/gamedev.png" alt="RPG Game" />
+            <div class="project-overlay">
+              <a href="https://1drv.ms/f/c/828b5eac5eed3c44/ElT8GPL_VkVBkWIVe5mHmtMBzmjBR_2Bk5Q7sdXO5I1N-A?e=iGhFSS" target="_blank" class="project-link-btn">View Project →</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span>Java</span><span>OOP</span><span>Game Dev</span></div>
+            <h3>RPG Game — Java</h3>
+            <p>Object-Oriented Programming project — a role-playing game built in Java showcasing class design, inheritance, and game logic.</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="https://brycemendez.github.io/Portfolio/images/mobileapk.png" alt="AI Study App" />
+            <div class="project-overlay">
+              <a href="https://www.figma.com/board/YHBi9Nq0rfVZvpUOHWRidi/Story-Board?node-id=0-1&t=2UcBVrz3FXBI5bkM-1" target="_blank" class="project-link-btn">View on Figma →</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span>Figma</span><span>UX Design</span><span>AI</span></div>
+            <h3>AI Study Companion App</h3>
+            <p>Systems Analysis & Design project — a mobile application concept using AI to help students study more efficiently, storyboarded in Figma.</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="https://brycemendez.github.io/Portfolio/images/webdesign.png" alt="GameRift Website" />
+            <div class="project-overlay">
+              <a href="https://brycemendez.github.io/newgamerift/" target="_blank" class="project-link-btn">Live Site →</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span>HTML</span><span>CSS</span><span>Web Design</span></div>
+            <h3>GameRift Website</h3>
+            <p>First-ever website project built from scratch using HTML and CSS in Web Development class — a gaming-themed landing page.</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="https://brycemendez.github.io/Portfolio/images/evaluationsystem.png" alt="Evaluation System" />
+            <div class="project-overlay">
+              <a href="https://brycemendez.github.io/Portfolio/images/evaluation.pdf" target="_blank" class="project-link-btn">View PDF →</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span>Java</span><span>Data Structures</span></div>
+            <h3>Evaluation System</h3>
+            <p>Data Structures project in Java — an evaluation system utilizing structured data management and file-based persistence.</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="https://brycemendez.github.io/Portfolio/images/breakout.png" alt="Breakout Game" />
+            <div class="project-overlay">
+              <a href="https://brycemendez.github.io/Break-Out-Game-Mendez/" target="_blank" class="project-link-btn">Play Game →</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span>JavaScript</span><span>HTML5</span><span>Game Dev</span></div>
+            <h3>Breakout Game</h3>
+            <p>First game development project — a classic Breakout game built with vanilla JavaScript and HTML5 Canvas, playable in the browser.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT ═══ -->
+  <section class="contact" id="contact">
+    <div class="contact-bg-text">CONNECT</div>
+    <div class="container">
+      <div class="section-label">06 / Contact</div>
+      <h2 class="section-title">Let's <span class="accent">Talk</span></h2>
+      <p class="section-sub">Whether you have a project in mind, an opportunity to discuss, or just want to say hello — my inbox is always open.</p>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon">📧</div>
+            <div>
+              <span class="contact-label">Email</span>
+              <a href="mailto:brycemendez570@gmail.com">brycemendez570@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📱</div>
+            <div>
+              <span class="contact-label">Mobile</span>
+              <a href="tel:09685861110">0968-586-1110</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <span class="contact-label">Location</span>
+              <span>Lapu-Lapu City, Cebu, Philippines</span>
+            </div>
+          </div>
+          <div class="contact-quote">
+            <em>"Bugs are opportunities to learn."</em>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Name</label>
+              <input type="text" id="fname" placeholder="Your Name" required />
+            </div>
+            <div class="form-group">
+              <label for="femail">Email</label>
+              <input type="email" id="femail" placeholder="your@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="fsubject">Subject</label>
+            <input type="text" id="fsubject" placeholder="What's this about?" />
+          </div>
+          <div class="form-group">
+            <label for="fmessage">Message</label>
+            <textarea id="fmessage" rows="5" placeholder="Tell me more..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message →</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-logo">BM<span class="accent">.</span></span>
+      <span class="footer-copy">© 2025 Bryce Mendez — All Rights Reserved</span>
+      <div class="footer-socials">
+        <a href="https://www.facebook.com/bryce.mendez.513333" target="_blank">FB</a>
+        <a href="https://www.instagram.com/yce_mndz/" target="_blank">IG</a>
+        <a href="https://www.linkedin.com/in/mendezbryce" target="_blank">LI</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
